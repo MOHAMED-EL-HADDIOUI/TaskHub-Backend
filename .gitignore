@@ -1,0 +1,15 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Python build/runtime artifacts
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+
+# Local IDE files
+.idea/
+.vscode/
