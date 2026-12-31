@@ -177,7 +177,6 @@ def login_user(request):
     user = authenticate(username=username, password=password)
 
     # Debugging: Print the result of authentication
-    print(f"User authenticated: {user}")
 
     if user is not None:
         # If user is authenticated, create a token
