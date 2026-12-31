@@ -171,8 +171,7 @@ def login_user(request):
     if not username or not password:
         return Response({"error": "Username and password are required."}, status=status.HTTP_400_BAD_REQUEST)
 
-    # Debugging: Print the incoming data
-    print(f"Received username: {username}, password: {password}")
+    # Never log submitted credentials or authentication payloads.
 
     # Authenticate the user
     user = authenticate(username=username, password=password)
